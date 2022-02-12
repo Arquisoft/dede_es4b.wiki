@@ -18,8 +18,8 @@
           - 12_glossary.adoc --> Hugo
 
 ## Revisión tareas reuniones anteriores
-	Todos los miembros del equipo miramos TypeScript.
-        Todos nos informamos sobre la arquitectura MERN
+Todos los miembros del equipo miramos TypeScript.
+Todos nos informamos sobre la arquitectura MERN
 
 ## Descripción decisiones tomadas
 	Hemos decidido que nuestra tienda sea de deporte, porque nos parecía lo más interesante.
