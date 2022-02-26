@@ -26,4 +26,4 @@
 ## Descripción decisiones tomadas
 	Decidimos hacer la documentación por ahora en Español, por restricciones de tiempo y facilidad en el manejo del idioma. 
 	Utilizar el apartado Discussions, porque nos va a facilitar las cosas.
-	Crear varios proyectos (documentación, frontend, backend, base de datos) para tener tableros independientes para las distintas partes del proyecto.
+	Crear varios proyectos (general, frontend, backend, base de datos) para tener tableros independientes para las distintas partes del proyecto.
