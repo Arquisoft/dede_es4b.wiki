@@ -18,7 +18,7 @@
 		- Hacer leyenda de los diagramas de secuencia (Laís) https://github.com/Arquisoft/dede_es4b/issues/47
 		- Apartado 07 -> insertar diagramas (Laís) https://github.com/Arquisoft/dede_es4b/issues/48
 		- Apartado 01 -> mejorar la documentación (Miriam) https://github.com/Arquisoft/dede_es4b/issues/45
-		- Crear los nuevos proyectos en el GitHub (Manuel)
+		- Crear los nuevos proyectos en el GitHub (Manuel) https://github.com/Arquisoft/dede_es4b/issues/51
 
 ## Revisión tareas reuniones anteriores
 	Todas las personas del grupo hicieron la parte del documentación que les tocaba. 
