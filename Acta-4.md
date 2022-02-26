@@ -11,9 +11,9 @@
 ## Trabajo próxima sesión (issues abiertos)
 	Mejoras de la documentación:
 		- Escribir toda la documentación en Español (Todos)
-		- Apartado 09 -> cambiar a restricciones las tecnologías que nos imponen (Hugo)
+		- Apartado 09 -> cambiar a restricciones las tecnologías que nos imponen (Hugo) https://github.com/Arquisoft/dede_es4b/issues/43
 		- Apartado 02 -> cambiar 2.2 por 2.1 (Laís)
-		- Apartado 11 -> 11.2 riesgo y 11.2 deuda, poner el numero en los subapartados (Hugo)
+		- Apartado 11 -> 11.2 riesgo y 11.2 deuda, poner el numero en los subapartados (Hugo) https://github.com/Arquisoft/dede_es4/issues/44
 		- Apartado 04 -> cambiar la decisión organizativa (Andrea)
 		- Hacer leyenda de los diagramas de secuencia (Laís)
 		- Apartado 07 -> insertar diagramas (Laís)
