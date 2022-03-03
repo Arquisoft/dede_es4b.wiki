@@ -12,9 +12,9 @@
 * Creación y gestión de la base de datos (Laís)
 * Menú de navegación
 * Añadir producto FrontEnd
-* Añadir producto BackEnd (Hugo)
+* Añadir producto BackEnd (Hugo) [Issue 61](https://github.com/Arquisoft/dede_es4b/issues/61)
 * Eliminar producto FrontEnd
-* Eliminar producto BackEnd (Hugo)
+* Eliminar producto BackEnd (Hugo) [Issue 60](https://github.com/Arquisoft/dede_es4b/issues/60)
 * Ver carrito
 * Ver productos del catalogo FrontEnd
 * Ver productos del catalogo BackEnd
