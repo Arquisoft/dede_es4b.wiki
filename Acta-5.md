@@ -10,7 +10,7 @@
 
 ## Trabajo próxima sesión (issues abiertos)
 * Creación y gestión de la base de datos (Laís)
-* Menú de navegación
+* Menú de navegación [Issue 66](https://github.com/Arquisoft/dede_es4b/issues/66)
 * Añadir producto FrontEnd 
 * Añadir producto BackEnd (Hugo) [Issue 60](https://github.com/Arquisoft/dede_es4b/issues/60)
 * Eliminar producto FrontEnd
