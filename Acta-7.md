@@ -18,6 +18,7 @@
 * Hacer una pantalla home (Miriam)
 * Hacer el frontEnd del login (Manu)
 * Hacer el backEnd del login (Hugo)
+* Ver detalle del producto (Miriam)
 * Actualizar documentación (Todos)
 * Añadir dependencias a la documentación (Todos)
 * Funcionalidad al icono del avatar (login o ver perfil) (Miriam)
