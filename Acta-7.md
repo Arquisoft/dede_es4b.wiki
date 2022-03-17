@@ -27,10 +27,11 @@
 * Realizar filtros (Hugo)
 * Hacer la paginación (Hugo)
 * CRUD service de usuarios (Hugo)
+* Funcionalidad al botón de ordenar productos (Manu)
 
 
 ## Revisión tareas reuniones anteriores
 * Realizamos en clase la revisión del primer prototipo
 	
 ## Descripción decisiones tomadas
-* Hemos concretado que vende nuestra aplicacion, porque es importante para tener claro el modelo de datos. 
+* Hemos concretado que vende nuestra aplicación, porque es importante para tener claro el modelo de datos. 
