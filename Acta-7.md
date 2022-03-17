@@ -18,7 +18,7 @@
 * Hacer el frontEnd del login
 * Hacer el backEnd del login (Hugo)
 * Actualizar documentacion (Todos)
-** Añadir dependencias a la documentación
+* Añadir dependencias a la documentación
 * Funcionalidad al icono del avatar (login o ver perfil) (Miriam)
 * Documento en wiki de decisiones arquitectonicas 
 * Investigar sobre solid y sobre su implementación (Laís)
