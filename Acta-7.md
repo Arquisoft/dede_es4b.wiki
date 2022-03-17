@@ -13,14 +13,15 @@
 * Añadir productos al carrito (Manu)
 * Eliminar productos del carrito (Andrea)
 * Aumentar las unidades de productos del carrito (Andrea)
-* Cambiar visualizacion del carrito (Andrea)
-* Hacer una pantalla home 
-* Hacer el frontEnd del login
+* Cambiar visualización del carrito (Andrea)
+* Formulario de compra (Andrea)
+* Hacer una pantalla home (Miriam)
+* Hacer el frontEnd del login (Manu)
 * Hacer el backEnd del login (Hugo)
-* Actualizar documentacion (Todos)
-* Añadir dependencias a la documentación
+* Actualizar documentación (Todos)
+* Añadir dependencias a la documentación (Todos)
 * Funcionalidad al icono del avatar (login o ver perfil) (Miriam)
-* Documento en wiki de decisiones arquitectonicas 
+* Documento en wiki de decisiones arquitectonicas (Todos)
 * Investigar sobre solid y sobre su implementación (Laís)
 * Realizar filtros (Hugo)
 * Hacer la paginación (Hugo)
