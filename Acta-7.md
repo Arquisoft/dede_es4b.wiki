@@ -10,13 +10,13 @@
 
 ## Trabajo próxima sesión (issues abiertos)
 * Arreglar problema de estilo en NavBar (Miriam)
-* Añadir productos al carrito (Manu)
+* Añadir productos al carrito (Manu) [issue](https://github.com/Arquisoft/dede_es4b/issues/70)
 * Eliminar productos del carrito (Andrea)
 * Aumentar las unidades de productos del carrito (Andrea)
 * Cambiar visualización del carrito (Andrea)
 * Formulario de compra (Andrea)
 * Hacer una pantalla home (Miriam)
-* Hacer el frontEnd del login (Manu)
+* Hacer el frontEnd del login (Manu) [issue](https://github.com/Arquisoft/dede_es4b/issues/92)
 * Hacer el backEnd del login (Hugo)
 * Ver detalle del producto (Miriam)
 * Actualizar documentación (Todos)
@@ -27,7 +27,7 @@
 * Realizar filtros (Hugo)
 * Hacer la paginación (Hugo)
 * CRUD service de usuarios (Hugo)
-* Funcionalidad al botón de ordenar productos (Manu)
+* Funcionalidad al botón de ordenar productos (Manu) [issue](https://github.com/Arquisoft/dede_es4b/issues/91)
 
 
 ## Revisión tareas reuniones anteriores
