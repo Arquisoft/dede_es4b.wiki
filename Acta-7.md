@@ -21,7 +21,7 @@
 * Ver detalle del producto (Miriam)
 * Actualizar documentación (Todos)
 * Añadir dependencias a la documentación (Todos)
-* Funcionalidad al icono del avatar (login o ver perfil) (Miriam)
+* Funcionalidad al icono del avatar [issue](https://github.com/Arquisoft/dede_es4b/issues/98)
 * Documento en wiki de decisiones arquitectonicas (Todos)
 * Investigar sobre solid y sobre su implementación (Laís)
 * Realizar filtros (Hugo)
