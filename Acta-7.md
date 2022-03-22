@@ -15,7 +15,7 @@
 * Aumentar las unidades de productos del carrito [issue](https://github.com/Arquisoft/dede_es4b/issues/95)
 * Cambiar visualización del carrito [issue](https://github.com/Arquisoft/dede_es4b/issues/96)
 * Formulario de compra (Andrea)
-* Hacer una pantalla home (Miriam)
+* Hacer una pantalla home [issue](https://github.com/Arquisoft/dede_es4b/issues/101)
 * Hacer el frontEnd del login [issue](https://github.com/Arquisoft/dede_es4b/issues/92)
 * Hacer el backEnd del login (Hugo)
 * Ver detalle del producto [issue](https://github.com/Arquisoft/dede_es4b/issues/99)
