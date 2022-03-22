@@ -9,7 +9,7 @@
 * Tsegan Manuel Antón de la Calle - UO276213
 
 ## Trabajo próxima sesión (issues abiertos)
-* Arreglar problema de estilo en NavBar (Miriam)
+* Arreglar problema de estilo en NavBar [issue](https://github.com/Arquisoft/dede_es4b/issues/100)
 * Añadir productos al carrito  [issue](https://github.com/Arquisoft/dede_es4b/issues/70)
 * Eliminar productos del carrito [issue](https://github.com/Arquisoft/dede_es4b/issues/94)
 * Aumentar las unidades de productos del carrito [issue](https://github.com/Arquisoft/dede_es4b/issues/95)
