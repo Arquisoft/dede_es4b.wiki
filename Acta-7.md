@@ -18,7 +18,7 @@
 * Hacer una pantalla home (Miriam)
 * Hacer el frontEnd del login [issue](https://github.com/Arquisoft/dede_es4b/issues/92)
 * Hacer el backEnd del login (Hugo)
-* Ver detalle del producto (Miriam)
+* Ver detalle del producto [issue](https://github.com/Arquisoft/dede_es4b/issues/99)
 * Actualizar documentación (Todos)
 * Añadir dependencias a la documentación (Todos)
 * Funcionalidad al icono del avatar [issue](https://github.com/Arquisoft/dede_es4b/issues/98)
