@@ -1,0 +1,21 @@
+## Fecha
+### 24/03/2022
+
+## Participantes
+* Andrea María Delgado Alonso - UO271355
+* Hugo Hevia García - UO277553
+* Miriam González Alonso - UO277878
+* Laís García Suárez - UO276208
+* Tsegan Manuel Antón de la Calle - UO276213
+
+## Trabajo próxima sesión (issues abiertos)
+* Cambiar todo el frontend para adaptarlo al nuevo framework de CSS. (Miriam, Andrea, Manu)
+* Finalizar el login del frontend. (Manu)
+* Realizar la vista: Pasar por caja. (Manu)
+## Revisión tareas reuniones anteriores
+* Los productos del catálogo ya se pueden ordenar por precio.
+* Login en el frotend casi listo. Sólo falta la comprobación de los datos introducidos y el reenvío al backend. 
+	
+## Descripción decisiones tomadas
+* El equipo ha decidido usar un nuevo framework de CSS: [mui](https://mui.com/) -> [Tailwind](https://tailwindcss.com/). Decidimos cambiar de framework para darle un estilo único a nuestra tienda que nos distinga de la competencia. La decisión se tomó tras una [votación](https://github.com/Arquisoft/dede_es4b/discussions/59) haciendo uso de 
+ Discussions.
