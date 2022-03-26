@@ -12,7 +12,9 @@
 * Cambiar todo el frontend para adaptarlo al nuevo framework de CSS. (Miriam, Andrea, Manu) [issue](https://github.com/Arquisoft/dede_es4b/issues/103)
 * Finalizar el login del frontend. (Manu) [issue](https://github.com/Arquisoft/dede_es4b/issues/92)
 * Realizar la vista: Pasar por caja. (Manu) [issue](https://github.com/Arquisoft/dede_es4b/issues/102)
+* Implementar solid en backend. (Laís) [issue](https://github.com/Arquisoft/dede_es4b/issues/89)
 ## Revisión tareas reuniones anteriores
+* El modelo de producto de mongoose fue actualizado.
 * Los productos del catálogo ya se pueden ordenar por precio.
 * Login en el frotend casi listo. Sólo falta la comprobación de los datos introducidos y el reenvío al backend. 
 	
