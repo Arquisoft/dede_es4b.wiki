@@ -18,7 +18,7 @@
 * Realizar filtros (Hugo) [issue](https://github.com/Arquisoft/dede_es4b/issues/107)
 * Hacer Home (Miriam)
 * Mirar APIs para calcular costes de envío y tests (Laís)
-* FrontEnd de SOLID (Manu)
+* FrontEnd de SOLID (Manu) [issue](https://github.com/Arquisoft/dede_es4b/issues/113)
 * Actualizar documentación (Todos)
 * Ver detalles productos (Miriam)
 * Arreglar y añadir funcionalidad a NavBar (Miriam)
