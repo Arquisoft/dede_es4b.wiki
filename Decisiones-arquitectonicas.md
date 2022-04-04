@@ -7,4 +7,5 @@
 * MongoDB para la base de datos
 * Tailwind UI para el estilo de los componentes
 * La documentación la realizamos en español
+* Usar la API Shippo Documentation para calcular los costes de enviar algo de una dirección a otra.
 
