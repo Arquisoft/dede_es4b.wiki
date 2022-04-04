@@ -16,12 +16,12 @@
 * CRUD service de usuarios (Hugo) [issue](https://github.com/Arquisoft/dede_es4b/issues/109)
 * Hacer el backEnd del login (Hugo) [issue](https://github.com/Arquisoft/dede_es4b/issues/106)
 * Realizar filtros (Hugo) [issue](https://github.com/Arquisoft/dede_es4b/issues/107)
-* Hacer Home (Miriam)
+* Hacer Home (Miriam) [issue](https://github.com/Arquisoft/dede_es4b/issues/101)
 * Mirar APIs para calcular costes de envío y tests (Laís)
 * FrontEnd de SOLID (Manu) [issue](https://github.com/Arquisoft/dede_es4b/issues/113)
 * Actualizar documentación (Todos)
-* Ver detalles productos (Miriam)
-* Arreglar y añadir funcionalidad a NavBar (Miriam)
+* Ver detalles productos (Miriam) [issue](https://github.com/Arquisoft/dede_es4b/issues/99)
+* Arreglar y añadir funcionalidad a NavBar (Miriam) [issue](https://github.com/Arquisoft/dede_es4b/issues/100)
 * Dar funcionalidad a carrito (Andrea)
 
 ## Revisión tareas reuniones anteriores
