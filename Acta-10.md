@@ -24,4 +24,4 @@ Realiazado:
 * Se calcula obtiene la dirección de envío y los costes (SOLID POD + API COSTES).
 	
 ## Descripción decisiones tomadas
-* Despligue de la aplicación HEROKU. Actualmente nos interesa porque es gratis y sencillo.
+* Despligue de la aplicación en Azure. Actualmente nos interesa porque estamos familiarizados con el entorno.
