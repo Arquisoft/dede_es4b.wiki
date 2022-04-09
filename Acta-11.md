@@ -1,5 +1,4 @@
 ## Fecha
-### Reunión extraordinaria para la salida del producto.
 ### 09/04/2022
 
 ## Participantes
@@ -24,13 +23,21 @@
 * Añadir más productos. (Laís)
 * Arreglar tests backend. (Laís)
 * Actualizar esquema de pedidos en BD. (Laís)
-* Desplegar e integración continua. (Hugo)
+* Despliegue e integración continua. (Hugo)
 * Pruebas de aceptación. (?)
-* Control de fallos al actualizar el POD. (Manu)
+* [Mejorar el feedback en el checkout](https://github.com/Arquisoft/dede_es4b/issues/147) (Manu)
+* [Poder ver los pedidos realizados.](https://github.com/Arquisoft/dede_es4b/issues/149) (Manu)
+* [Realizar pruebas en el catálogo](https://github.com/Arquisoft/dede_es4b/issues/150) (Manu)
 * Actualizar toda la documentación. (Todos)
-* Poder ver los pedidos realizados. (?)
+
 * Elegir talla en el frontend (Miriam)
 
+## Revisión tareas reuniones anteriores
+	
+   * Revisión de la versión 1.0 en clase y de los errores a corregir para la entrega final.
+	
+## Descripción decisiones tomadas
+Hemos decidido que vamos a implementar las [funcionalidades opcionales](https://arquisoft.github.io/course2122/labEnunciadoPractica.html#OPTIONAL).
 * Opcional: comentarios
    * Crud service de comentarios (Hugo)
    * Validador de comentarios (Hugo)
@@ -44,8 +51,3 @@
    * Formulario para añadir, actualizar o eliminar productos (?)
    * Opción especial en NavBar para entrar como administrador (?)
 
-## Revisión tareas reuniones anteriores
-	
-   * Revisión de la versión 1.0 en clase y de los errores a corregir para la entrega final.
-	
-## Descripción decisiones tomadas
