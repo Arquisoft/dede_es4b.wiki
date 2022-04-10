@@ -29,7 +29,7 @@
 * [Poder ver los pedidos realizados.](https://github.com/Arquisoft/dede_es4b/issues/149) (Manu)
 * [Realizar pruebas en el catálogo](https://github.com/Arquisoft/dede_es4b/issues/150) (Manu)
 * Actualizar toda la documentación. (Todos)
-
+* Realizar pruebas en el carrito (Andrea)
 * Elegir talla en el frontend (Miriam)
 
 ## Revisión tareas reuniones anteriores
