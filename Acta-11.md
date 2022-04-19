@@ -17,6 +17,7 @@
 * Pruebas frontend. (?)
 * Validadores para CRUD de órdenes. (Hugo)
 * Método para filtrar productos por talla. (Hugo)
+* Método para filtrar productos por búsqueda. (Hugo)
 * Filtros de la NavBar. (Miriam)
 * Barra búsqueda NavBar. (Miriam)
 * Método para filtrar productos por secciones. (Hugo)
