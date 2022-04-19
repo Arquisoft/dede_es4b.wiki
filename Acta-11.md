@@ -37,7 +37,7 @@
    * Revisión de la versión 1.0 en clase y de los errores a corregir para la entrega final.
 	
 ## Descripción decisiones tomadas
-Hemos decidido que vamos a implementar las [funcionalidades opcionales](https://arquisoft.github.io/course2122/labEnunciadoPractica.html#OPTIONAL).
+Hemos decidido que si podemos vamos a implementar las [funcionalidades opcionales](https://arquisoft.github.io/course2122/labEnunciadoPractica.html#OPTIONAL).
 * Opcional: comentarios
    * Crud service de comentarios (Hugo)
    * Validador de comentarios (Hugo)
