@@ -22,7 +22,7 @@
 * Barra búsqueda NavBar. (Miriam)
 * Método para filtrar productos por secciones. (Hugo)
 * Añadir más productos. (Laís)
-* Arreglar tests backend. (Laís)
+* [Arreglar tests backend.](https://github.com/Arquisoft/dede_es4b/issues/155) (Laís)
 * Actualizar esquema de pedidos en BD. (Laís)
 * Despliegue e integración continua. (Hugo)
 * Pruebas de aceptación. (?)
