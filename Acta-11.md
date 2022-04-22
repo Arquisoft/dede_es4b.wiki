@@ -23,7 +23,7 @@
 * Método para filtrar productos por secciones. (Hugo)
 * Añadir más productos. (Laís)
 * [Arreglar tests backend.](https://github.com/Arquisoft/dede_es4b/issues/155) (Laís)
-* Actualizar esquema de pedidos en BD. (Laís)
+* [Actualizar esquema de pedidos en BD.](https://github.com/Arquisoft/dede_es4b/issues/156) (Laís)
 * Despliegue e integración continua. (Hugo)
 * Pruebas de aceptación. (?)
 * [Mejorar el feedback en el checkout](https://github.com/Arquisoft/dede_es4b/issues/147) (Manu)
