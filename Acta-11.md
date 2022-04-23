@@ -20,7 +20,7 @@
 * [Método para filtrar productos por búsqueda.](https://github.com/Arquisoft/dede_es4b/issues/162) (Hugo)
 * Filtros de la NavBar. (Miriam)
 * Barra búsqueda NavBar. (Miriam)
-* Método para filtrar productos por secciones.(https://github.com/Arquisoft/dede_es4b/issues/163) (Hugo)
+* [Método para filtrar productos por secciones.](https://github.com/Arquisoft/dede_es4b/issues/163) (Hugo)
 * Añadir más productos. (Laís)
 * [Arreglar tests backend.](https://github.com/Arquisoft/dede_es4b/issues/155) (Laís)
 * [Actualizar esquema de pedidos en BD.](https://github.com/Arquisoft/dede_es4b/issues/156) (Laís)
