@@ -19,7 +19,7 @@
 * [Método para filtrar productos por talla.](https://github.com/Arquisoft/dede_es4b/issues/161) (Hugo)
 * [Método para filtrar productos por búsqueda.](https://github.com/Arquisoft/dede_es4b/issues/162) (Hugo)
 * [Filtros de la NavBar](https://github.com/Arquisoft/dede_es4b/issues/166) (Miriam)
-* Barra búsqueda NavBar. (Miriam)
+* [Barra búsqueda NavBar](https://github.com/Arquisoft/dede_es4b/issues/167) (Miriam)
 * [Método para filtrar productos por secciones.](https://github.com/Arquisoft/dede_es4b/issues/163) (Hugo)
 * Añadir más productos. (Laís)
 * [Arreglar tests backend.](https://github.com/Arquisoft/dede_es4b/issues/155) (Laís)
@@ -31,7 +31,7 @@
 * [Realizar pruebas en el catálogo](https://github.com/Arquisoft/dede_es4b/issues/150) (Manu)
 * Actualizar toda la documentación. (Todos)
 * Realizar pruebas en el carrito (Andrea)
-* Elegir talla en el frontend (Miriam)
+* [Elegir talla en el frontend](https://github.com/Arquisoft/dede_es4b/issues/168) (Miriam)
 
 ## Revisión tareas reuniones anteriores
 	
