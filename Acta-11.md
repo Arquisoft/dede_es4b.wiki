@@ -10,7 +10,7 @@
 
 ## Trabajo próxima sesión (issues abiertos)
 * Seguir actualizando la interfaz a Tailwind. (?)
-* Añadir paginación en interfaz. (Andrea)
+* [Añadir paginación en interfaz.](https://github.com/Arquisoft/dede_es4b/issues/153) (Andrea)
 * Arreglar varios errores en la interfaz. (Todos)
 * [CRUD service de órdenes.](https://github.com/Arquisoft/dede_es4b/issues/159) (Hugo)
 * [Acabar pruebas backend.](https://github.com/Arquisoft/dede_es4b/issues/146) (Laís y Hugo)
