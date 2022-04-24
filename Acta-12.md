@@ -33,6 +33,7 @@
 * [Elegir talla en el frontend](https://github.com/Arquisoft/dede_es4b/issues/168) (Miriam)
 * Conseguir desplegar la aplicación (Todos)
 * Pruebas de carga (Hugo y Laís)
+* Añadir la talla del producto al carrito (Andrea)
 
 ## Revisión tareas reuniones anteriores
 	
