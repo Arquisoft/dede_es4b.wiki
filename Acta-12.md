@@ -55,3 +55,4 @@ Hemos decidido que si podemos vamos a implementar las [funcionalidades opcionale
    * Tambien añadimos alguna tarea mas que vimos necesaria.
 	
 ## Descripción decisiones tomadas
+Hemos decidido dividirnos los test que quedaban, los de carga para las personas que están trabajando en el BackEnd y los aceptación para las personas del FrontEnd.
