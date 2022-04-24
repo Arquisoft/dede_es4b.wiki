@@ -35,12 +35,6 @@
 * Pruebas de carga (Hugo y Laís)
 * Añadir la talla del producto al carrito (Andrea)
 
-## Revisión tareas reuniones anteriores
-	
-   * Se ha revisado como van avanzando las tareas de cada uno, y resolviendo algunos problemas que nos encontramos. 
-   * Tambien añadimos alguna tarea mas que vimos necesaria.
-	
-## Descripción decisiones tomadas
 Hemos decidido que si podemos vamos a implementar las [funcionalidades opcionales](https://arquisoft.github.io/course2122/labEnunciadoPractica.html#OPTIONAL).
 * Opcional: comentarios
    * Crud service de comentarios (Hugo)
@@ -54,3 +48,10 @@ Hemos decidido que si podemos vamos a implementar las [funcionalidades opcionale
 * Opcional: gestión de administración.
    * Formulario para añadir, actualizar o eliminar productos 
    * Opción especial en NavBar para entrar como administrador 
+
+## Revisión tareas reuniones anteriores
+	
+   * Se ha revisado como van avanzando las tareas de cada uno, y resolviendo algunos problemas que nos encontramos. 
+   * Tambien añadimos alguna tarea mas que vimos necesaria.
+	
+## Descripción decisiones tomadas
