@@ -18,7 +18,7 @@
 * [Validadores para CRUD de órdenes.](https://github.com/Arquisoft/dede_es4b/issues/160) (Hugo)
 * [Método para filtrar productos por talla.](https://github.com/Arquisoft/dede_es4b/issues/161) (Hugo)
 * [Método para filtrar productos por búsqueda.](https://github.com/Arquisoft/dede_es4b/issues/162) (Hugo)
-* Filtros de la NavBar. (Miriam)
+* [Filtros de la NavBar](https://github.com/Arquisoft/dede_es4b/issues/166) (Miriam)
 * Barra búsqueda NavBar. (Miriam)
 * [Método para filtrar productos por secciones.](https://github.com/Arquisoft/dede_es4b/issues/163) (Hugo)
 * Añadir más productos. (Laís)
