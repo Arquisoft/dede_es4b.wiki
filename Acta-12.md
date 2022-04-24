@@ -41,7 +41,7 @@ Hemos decidido que si podemos vamos a implementar las [funcionalidades opcionale
    * Esquema en la BD (Laís)
 * Opcional: elección de envío. 
    * Método de envío para elegir el envío (Laís)
-   * Mostrar elección en frontend 
+   * Mostrar elección en frontend (Andrea)
 * Opcional: permitir al usuario que tenga más de una dirección en sus PODs. 
 * Opcional: gestión de administración.
    * Formulario para añadir, actualizar o eliminar productos 
