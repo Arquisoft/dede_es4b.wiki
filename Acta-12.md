@@ -27,7 +27,7 @@
 * [Barra de navegación distintita si el usuario ha iniciado sesión](https://github.com/Arquisoft/dede_es4b/issues/170) (Manu)
 * [Página de registro](https://github.com/Arquisoft/dede_es4b/issues/171) (Manu)
 * Actualizar toda la documentación. (Todos)
-* Realizar pruebas en el carrito (Andrea)
+* [Realizar pruebas en el carrito](https://github.com/Arquisoft/dede_es4b/issues/180) (Andrea)
 * [Elegir talla en el frontend](https://github.com/Arquisoft/dede_es4b/issues/168) (Miriam)
 * Conseguir desplegar la aplicación (Todos)
 * Pruebas de carga (Hugo y Laís)
