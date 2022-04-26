@@ -31,7 +31,7 @@
 * [Elegir talla en el frontend](https://github.com/Arquisoft/dede_es4b/issues/168) (Miriam)
 * Conseguir desplegar la aplicación (Todos)
 * Pruebas de carga (Hugo y Laís)
-* Añadir la talla del producto al carrito (Andrea)
+* [Añadir la talla del producto al carrito](https://github.com/Arquisoft/dede_es4b/issues/185) (Andrea)
 
 Hemos decidido que si podemos vamos a implementar las [funcionalidades opcionales](https://arquisoft.github.io/course2122/labEnunciadoPractica.html#OPTIONAL).
 * Opcional: comentarios
