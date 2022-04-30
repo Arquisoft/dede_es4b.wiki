@@ -2,7 +2,6 @@
 ### _Aquí encontrarás resúmenes de las reuniones de nuestro equipo a lo largo del desarrollo de Dedethlon._
 ### _También está el documento de decisiones arquitectónicas._
 
-***
 
 ## Equipo
 * [Andrea María Delgado Alonso - UO271355 ](https://github.com/uo271355)
