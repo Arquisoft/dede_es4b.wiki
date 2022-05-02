@@ -10,11 +10,11 @@
 
 ## Trabajo próxima sesión (issues abiertos)
 
-* Impedir acceso a no autorizados.
-* Cambiar puerto.
-* Pruebas e2e.
-* Cambios finales.
-* Filtros orden + paginación.
+* [Impedir acceso a no autorizados](https://github.com/Arquisoft/dede_es4b/issues/169)
+* [Cambiar puerto](https://github.com/Arquisoft/dede_es4b/issues/192)
+* [Pruebas e2e](https://github.com/Arquisoft/dede_es4b/issues/193)
+* [Cambios finales](https://github.com/Arquisoft/dede_es4b/issues/232)
+* [Filtros orden + paginación](https://github.com/Arquisoft/dede_es4b/issues/233)
 
 ## Revisión tareas reuniones anteriores
 	
